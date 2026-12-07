@@ -1,16 +1,64 @@
-## Hi there 👋
+Hi, I'm Lalitha E! 👋
 
-<!--
-**LALITHA-E/LALITHA-E** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI/ML Engineer | Python & Java Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about Artificial Intelligence and Machine Learning. I enjoy learning new technologies, developing projects, and improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🐍 Learning Python programming
+- ☕ Exploring Java development
+- 💡 Interested in building AI-powered applications
+- 🌱 Continuously learning and improving my technical skills
+- 🏆 Selected at college level for Smart India Hackathon 2026
+
+🛠️ Technical Skills
+
+Programming Languages
+
+- Python
+- Java
+
+Python Libraries
+
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+
+Database
+
+- MySQL
+- SQL
+
+Tools & Technologies
+
+- Git & GitHub
+- Jupyter Notebook
+- VS Code
+
+📂 My Projects
+
+- Employee Task Management System
+- Student Performance Tracker
+- College Detail Chatbot
+- Weather Web
+- Daily Quotes
+- Meeting Assistant
+
+🎯 Current Goals
+
+- Master Python programming
+- Learn Machine Learning algorithms
+- Explore Artificial Intelligence
+- Develop real-world AI/ML projects
+- Improve problem-solving skills
+
+📫 Connect With Me
+
+- LinkedIn: "Connect with me" (https://www.linkedin.com/in/lalithaaiml)
+
+---
+
+⭐ Thanks for visiting my profile!
