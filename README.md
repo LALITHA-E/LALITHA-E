@@ -1,4 +1,4 @@
-Hi, I'm Lalitha E! 👋
+# Hi, I'm Lalitha E! 👋
 
 Aspiring AI/ML Engineer | Python & Java Developer
 
