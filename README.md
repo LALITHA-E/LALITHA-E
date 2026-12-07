@@ -1,3 +1,9 @@
+Hi, I'm Lalitha E! 👋
+
+Aspiring AI/ML Engineer | Python & Java Developer
+
+Welcome to my GitHub profile! I'm passionate about Artificial Intelligence and Machine Learning. I enjoy learning new technologies, developing projects, and improving my programming skills.
+
 # 💫 About Me:
 - 🤖 Interested in Artificial Intelligence and Machine Learning<br>- 🐍 Learning Python programming<br>- ☕ Exploring Java development<br>- 💡 Interested in building AI-powered applications<br>- 🌱 Continuously learning and improving my technical skills<br>- 🏆 Selected at college level for Smart India Hackathon 2026
 
