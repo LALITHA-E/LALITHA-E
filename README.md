@@ -41,7 +41,20 @@ Tools & Technologies
 - Git and Github
 - Jupyter Notebook
 - VS Code
+- 
+## 🚀 My Projects
 
+### ☕ Java Development
+- [Employee Task Management System](https://github.com/LALITHA-E/Employee_Task_Management_System) – An employee task management application.
+
+### 🌐 Web Development
+- [Weather Web](https://github.com/LALITHA-E/Weather_Web) – A weather-related web application.
+- [College Detail Chatbot](https://github.com/LALITHA-E/CollegeDetailChatbot) – A chatbot for college-related information.
+- [Daily Quotes](https://github.com/LALITHA-E/Daily_Quotes) – A daily quotes web project.
+- [Student Performance Tracker](https://github.com/LALITHA-E/Student_Performance_Tracker) – A student performance tracking project.
+
+### 🤖 JavaScript Projects
+- [Meeting Assistant](https://github.com/LALITHA-E/MeetingAssistant) – A meeting assistant project.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/lalithaaiml) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lalithae26@gmail.com) 
